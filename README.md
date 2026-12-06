@@ -119,7 +119,7 @@ mern-pos-system/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/mern-pos-system.git
+git clone https://github.com/ajinkya029/mern-pos-system.git
 ```
 
 ### 2. Navigate to the Project
